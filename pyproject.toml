@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arcflow"
+version = "0.1.0"
+description = "Zero-dependency directed/undirected graph, shortest-path, network-flow, matching, and CPM DAG scheduling engine in pure Python."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Paras Kumar", email = "paras.kumar.bscs@gmail.com" }]
+keywords = [
+  "graph-algorithms",
+  "network-flow",
+  "shortest-path",
+  "dinic",
+  "bipartite-matching",
+  "critical-path-method",
+]
+
+[project.scripts]
+arcflow = "arcflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
